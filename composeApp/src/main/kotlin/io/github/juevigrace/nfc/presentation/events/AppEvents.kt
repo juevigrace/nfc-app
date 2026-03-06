@@ -5,4 +5,5 @@ sealed interface AppEvents {
     data object OnWrite : AppEvents
     data object OnPermissionGranted : AppEvents
     data object OnPermissionDenied : AppEvents
+    data object OnOpenNfcSettings : AppEvents
 }

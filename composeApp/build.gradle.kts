@@ -48,6 +48,7 @@ dependencies {
     implementation(libs.androidx.ui.test.junit4)
 
     implementation(libs.androidx.material3)
+    implementation(libs.androidx.material.icons.extended)
     implementation(libs.androidx.material3.windowsizeclass)
     implementation(libs.androidx.material3.adaptive.navigation.suite)
     implementation(libs.androidx.adaptive.layout)
